@@ -1,0 +1,26 @@
+{
+    "name": "inventory-management-app",
+    "version": "1.0.0",
+    "description": "Full-stack inventory management system with React and Node.js",
+    "main": "index.js",
+    "scripts": {
+        "install-all": "cd backend && npm install && cd ../frontend && npm install",
+        "backend": "cd backend && npm run dev",
+        "frontend": "cd frontend && npm start",
+        "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+        "build": "cd frontend && npm run build"
+    },
+    "keywords": [
+        "inventory",
+        "management",
+        "react",
+        "nodejs",
+        "express",
+        "sqlite"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
